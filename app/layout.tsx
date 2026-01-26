@@ -9,31 +9,31 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Nero Digital | Software Sob Medida",
+  title: "SCATTO | Tecnologia que trabalha por você",
   description:
-    "Software sob medida para negócios que querem escalar. Da landing page ao sistema complexo, transformamos ideias em produtos digitais que geram resultado.",
+    "Sites, sistemas e automações para quem não tem tempo a perder. Enquanto você cuida do seu negócio, a gente cuida da tecnologia.",
   keywords: [
-    "software house",
-    "desenvolvimento web",
-    "landing page",
-    "sistema de reservas",
+    "site para autônomo",
+    "sistema de agendamento",
     "automação whatsapp",
-    "dashboards",
-    "software sob medida",
+    "site para barbearia",
+    "sistema para clínica",
+    "landing page",
+    "site para negócio local",
   ],
-  authors: [{ name: "Nero Digital" }],
+  authors: [{ name: "SCATTO" }],
   openGraph: {
-    title: "Nero Digital | Software Sob Medida",
+    title: "SCATTO | Tecnologia que trabalha por você",
     description:
-      "Software sob medida para negócios que querem escalar. Da landing page ao sistema complexo.",
+      "Sites, sistemas e automações para quem não tem tempo a perder. A tecnologia certa pro seu negócio crescer.",
     type: "website",
     locale: "pt_BR",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nero Digital | Software Sob Medida",
+    title: "SCATTO | Tecnologia que trabalha por você",
     description:
-      "Software sob medida para negócios que querem escalar. Da landing page ao sistema complexo.",
+      "Sites, sistemas e automações para quem não tem tempo a perder. A tecnologia certa pro seu negócio crescer.",
   },
   robots: {
     index: true,

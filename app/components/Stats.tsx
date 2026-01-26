@@ -6,34 +6,28 @@ import { motion, useScroll, useTransform, useInView } from "framer-motion";
 const stats = [
   {
     number: "47+",
-    label: "projetos entregues",
+    label: "negócios transformados",
     description:
-      "De reservas online a automações WhatsApp, cada solução pensada para escalar seu negócio",
+      "Barbearias, clínicas, restaurantes, produtores... Gente real, como você, que deixou a correria de lado",
     gradient: "from-[#1A1A1A] to-[#1A1A1A]",
   },
   {
-    number: "93%",
-    label: "dos clientes renovam",
+    number: "500h",
+    label: "economizadas por mês",
     description:
-      "Parceria de longo prazo. Não entregamos e sumimos, evoluímos juntos",
+      "É o tempo médio que nossos clientes deixam de gastar com tarefas manuais. Imagine o que você faria com esse tempo",
     gradient: "from-[#1A1A1A] to-[#0A0A0A]",
   },
   {
-    number: "R$0",
-    label: "até R$100k+",
+    number: "24/7",
+    label: "seu negócio funcionando",
     description:
-      "Flexibilidade para atender sua barbearia ou fechar projetos enterprise",
+      "Agendamentos, atendimentos e vendas acontecendo mesmo quando você está dormindo ou com a família",
     gradient: "from-[#0A0A0A] to-[#0A0A0A]",
   },
 ];
 
-function StatCard({
-  stat,
-  index,
-}: {
-  stat: (typeof stats)[0];
-  index: number;
-}) {
+function StatCard({ stat, index }: { stat: (typeof stats)[0]; index: number }) {
   const cardRef = useRef<HTMLDivElement>(null);
   const isInView = useInView(cardRef, { once: true, margin: "-100px" });
 
@@ -59,9 +53,7 @@ function StatCard({
             <motion.span
               initial={{ opacity: 0, scale: 0.5 }}
               animate={
-                isInView
-                  ? { opacity: 1, scale: 1 }
-                  : { opacity: 0, scale: 0.5 }
+                isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.5 }
               }
               transition={{ duration: 0.5, delay: index * 0.2 + 0.3 }}
               className="text-6xl md:text-7xl lg:text-8xl font-extrabold text-[#FAFAFA]"
@@ -72,9 +64,7 @@ function StatCard({
               {stat.label}
             </p>
           </div>
-          <p className="text-[#8A8A8A] max-w-md text-lg">
-            {stat.description}
-          </p>
+          <p className="text-[#8A8A8A] max-w-md text-lg">{stat.description}</p>
         </div>
       </div>
 
@@ -95,7 +85,7 @@ export default function Stats() {
 
   return (
     <section ref={containerRef} className="py-20 md:py-32">
-      <div className="container-nero">
+      <div className="container-scatto">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -105,10 +95,10 @@ export default function Stats() {
           className="mb-16"
         >
           <span className="text-[#FF6B35] text-sm font-semibold tracking-wider uppercase mb-4 block">
-            Nossos números
+            Na prática
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#FAFAFA]">
-            Resultados que falam por si
+            Menos correria, mais resultado
           </h2>
         </motion.div>
 

@@ -3,220 +3,201 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 
-const differentials = [
-  {
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16.667 5L7.5 14.167 3.333 10" />
-      </svg>
-    ),
-    title: "Código limpo e documentado",
-    description: "Não vai virar legado. Qualquer dev consegue dar manutenção.",
-  },
-  {
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16.667 5L7.5 14.167 3.333 10" />
-      </svg>
-    ),
-    title: "Prazos realistas",
-    description: "Sem promessas impossíveis. Entregamos o que combinamos.",
-  },
-  {
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16.667 5L7.5 14.167 3.333 10" />
-      </svg>
-    ),
-    title: "Comunicação clara",
-    description: "Você sempre sabe o que está acontecendo com seu projeto.",
-  },
-  {
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16.667 5L7.5 14.167 3.333 10" />
-      </svg>
-    ),
-    title: "Suporte pós-entrega",
-    description: "Não sumimos depois do deploy. Evoluímos juntos.",
-  },
-  {
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M16.667 5L7.5 14.167 3.333 10" />
-      </svg>
-    ),
-    title: "Preço justo",
-    description: "Você paga pelo valor entregue, não por hora de trabalho.",
-  },
-];
-
-function CodeAnimation() {
-  return (
-    <div className="relative w-full h-full min-h-[400px] flex items-center justify-center">
-      {/* Terminal window */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
-        className="w-full max-w-md rounded-xl bg-[#0A0A0A] border border-white/10 overflow-hidden shadow-2xl"
-      >
-        {/* Terminal header */}
-        <div className="flex items-center gap-2 px-4 py-3 bg-[#1A1A1A] border-b border-white/5">
-          <div className="w-3 h-3 rounded-full bg-[#FF6B35]" />
-          <div className="w-3 h-3 rounded-full bg-white/20" />
-          <div className="w-3 h-3 rounded-full bg-white/20" />
-          <span className="ml-4 text-xs text-[#6B6B6B] font-mono">
-            nero-project
-          </span>
-        </div>
-
-        {/* Terminal content */}
-        <div className="p-4 font-mono text-sm">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.3 }}
-          >
-            <span className="text-[#FF6B35]">$</span>
-            <span className="text-[#8A8A8A]"> npm run build</span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.6 }}
-            className="mt-3 text-[#6B6B6B]"
-          >
-            <p>Creating optimized build...</p>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.9 }}
-            className="mt-3"
-          >
-            <span className="text-green-500">&#10003;</span>
-            <span className="text-[#8A8A8A]"> Compiled successfully</span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 1.2 }}
-            className="mt-1"
-          >
-            <span className="text-green-500">&#10003;</span>
-            <span className="text-[#8A8A8A]"> All tests passed</span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 1.5 }}
-            className="mt-1"
-          >
-            <span className="text-green-500">&#10003;</span>
-            <span className="text-[#8A8A8A]"> Ready for deploy</span>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 1.8 }}
-            className="mt-4 flex items-center"
-          >
-            <span className="text-[#FF6B35]">$</span>
-            <motion.span
-              animate={{ opacity: [1, 0, 1] }}
-              transition={{ duration: 1, repeat: Infinity }}
-              className="ml-1 w-2 h-4 bg-[#FAFAFA]"
-            />
-          </motion.div>
-        </div>
-      </motion.div>
-
-      {/* Floating elements */}
-      <motion.div
-        animate={{ y: [-10, 10, -10] }}
-        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-10 right-10 w-20 h-20 rounded-xl bg-gradient-to-br from-[#FF6B35]/20 to-transparent border border-[#FF6B35]/20"
-      />
-      <motion.div
-        animate={{ y: [10, -10, 10] }}
-        transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute bottom-10 left-10 w-16 h-16 rounded-full bg-gradient-to-br from-[#FF6B35]/10 to-transparent border border-white/5"
-      />
-    </div>
-  );
-}
-
 export default function Differentials() {
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-32">
-      <div className="container-nero">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Visual */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }}
-            transition={{ duration: 0.6 }}
-            className="order-2 lg:order-1"
-          >
-            <CodeAnimation />
-          </motion.div>
+    <section
+      ref={sectionRef}
+      className="py-20 md:py-32 relative overflow-hidden"
+    >
+      {/* Background */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0A0A0A] via-[#0F0F0F] to-[#0A0A0A]" />
 
-          {/* Content */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
-            transition={{ duration: 0.6 }}
-            className="order-1 lg:order-2"
+      {/* Subtle grid */}
+      <div className="absolute inset-0 grid-pattern opacity-20" />
+
+      {/* Glow accents */}
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/5 blur-3xl rounded-full" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-500/5 blur-3xl rounded-full" />
+
+      <div className="container-scatto relative z-10">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
+          transition={{ duration: 0.8 }}
+          className="max-w-4xl mx-auto text-center"
+        >
+          {/* Label */}
+          <motion.span
+            initial={{ opacity: 0 }}
+            animate={isInView ? { opacity: 1 } : { opacity: 0 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="text-blue-400 text-sm font-semibold tracking-wider uppercase mb-6 block"
           >
-            <span className="text-[#FF6B35] text-sm font-semibold tracking-wider uppercase mb-4 block">
-              Por que a Nero
+            Por que a Scatto?
+          </motion.span>
+
+          {/* Main statement */}
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-[#FAFAFA] mb-8 leading-tight"
+          >
+            Não somos uma agência de marketing.{" "}
+            <span className="text-[#6B6B6B]">
+              Nem uma fábrica de software genérica.
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#FAFAFA] mb-8">
-              Por que escolher a Nero?
-            </h2>
+          </motion.h2>
 
-            {/* Differentials list */}
-            <ul className="space-y-6">
-              {differentials.map((item, index) => (
-                <motion.li
-                  key={item.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={
-                    isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
-                  }
-                  transition={{ duration: 0.4, delay: index * 0.1 }}
-                  className="flex gap-4"
-                >
-                  <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#FF6B35]/10 flex items-center justify-center text-[#FF6B35]">
-                    {item.icon}
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-[#FAFAFA] mb-1">
-                      {item.title}
-                    </h3>
-                    <p className="text-[#8A8A8A]">{item.description}</p>
-                  </div>
-                </motion.li>
-              ))}
-            </ul>
+          {/* Core message */}
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.6, delay: 0.5 }}
+            className="text-xl md:text-2xl text-[#8A8A8A] mb-12 leading-relaxed max-w-3xl mx-auto"
+          >
+            Somos o seu{" "}
+            <span className="text-[#FAFAFA] font-semibold">
+              braço direito tecnológico
+            </span>
+            . Usamos o que há de mais avançado para garantir que pequenas e
+            médias empresas{" "}
+            <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent font-semibold">
+              joguem o jogo dos grandes
+            </span>
+            .
+          </motion.p>
+
+          {/* Tech stack badges */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.6, delay: 0.7 }}
+            className="flex flex-wrap items-center justify-center gap-3"
+          >
+            {[
+              "Next.js",
+              "React",
+              "OpenAI",
+              "Claude AI",
+              "TypeScript",
+              "Node.js",
+              "PostgreSQL",
+              "AWS",
+            ].map((tech, index) => (
+              <motion.span
+                key={tech}
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={
+                  isInView
+                    ? { opacity: 1, scale: 1 }
+                    : { opacity: 0, scale: 0.9 }
+                }
+                transition={{ duration: 0.3, delay: 0.8 + index * 0.05 }}
+                className="px-4 py-2 rounded-full bg-[#1A1A1A] border border-white/10 text-sm text-[#6B6B6B] hover:text-[#FAFAFA] hover:border-blue-500/30 transition-all duration-300"
+              >
+                {tech}
+              </motion.span>
+            ))}
           </motion.div>
-        </div>
+
+          {/* Divider */}
+          <motion.div
+            initial={{ scaleX: 0 }}
+            animate={isInView ? { scaleX: 1 } : { scaleX: 0 }}
+            transition={{ duration: 0.8, delay: 1 }}
+            className="w-24 h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent mx-auto my-16"
+          />
+
+          {/* Value props */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+            transition={{ duration: 0.6, delay: 1.1 }}
+            className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto"
+          >
+            {[
+              {
+                icon: (
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                ),
+                title: "Código proprietário",
+                description:
+                  "Você é dono de tudo que construímos. Sem lock-in.",
+              },
+              {
+                icon: (
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 6v6l4 2" />
+                  </svg>
+                ),
+                title: "Suporte contínuo",
+                description: "Não sumimos após a entrega. Evoluímos junto.",
+              },
+              {
+                icon: (
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg>
+                ),
+                title: "ROI garantido",
+                description: "Se não se paga, não fazemos. Simples assim.",
+              },
+            ].map((item, index) => (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 20 }}
+                animate={
+                  isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }
+                }
+                transition={{ duration: 0.5, delay: 1.2 + index * 0.1 }}
+                className="text-center"
+              >
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500/20 to-cyan-500/10 flex items-center justify-center text-blue-400 mx-auto mb-4">
+                  {item.icon}
+                </div>
+                <h3 className="text-lg font-semibold text-[#FAFAFA] mb-2">
+                  {item.title}
+                </h3>
+                <p className="text-[#6B6B6B] text-sm">{item.description}</p>
+              </motion.div>
+            ))}
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   );

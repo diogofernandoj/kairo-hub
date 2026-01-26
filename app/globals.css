@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════════════
-   NERO DIGITAL - Design System
+   SCATTO - Design System
    ═══════════════════════════════════════════════════════════ */
 
 :root {
   /* Primary Colors */
-  --nero-black: #0A0A0A;
-  --nero-white: #FAFAFA;
-  --nero-gray-dark: #1A1A1A;
+  --scatto-black: #0a0a0a;
+  --scatto-white: #fafafa;
+  --scatto-gray-dark: #1a1a1a;
 
   /* Accent Colors */
-  --nero-orange: #FF6B35;
-  --nero-orange-hover: #FF8555;
-  --nero-gray-medium: #6B6B6B;
-  --nero-gray-light: #8A8A8A;
+  --scatto-orange: #ff6b35;
+  --scatto-orange-hover: #ff8555;
+  --scatto-gray-medium: #6b6b6b;
+  --scatto-gray-light: #8a8a8a;
 
   /* Spacing (8px system) */
   --space-1: 0.5rem;
@@ -45,13 +45,13 @@
 }
 
 @theme inline {
-  --color-nero-black: var(--nero-black);
-  --color-nero-white: var(--nero-white);
-  --color-nero-gray-dark: var(--nero-gray-dark);
-  --color-nero-orange: var(--nero-orange);
-  --color-nero-orange-hover: var(--nero-orange-hover);
-  --color-nero-gray-medium: var(--nero-gray-medium);
-  --color-nero-gray-light: var(--nero-gray-light);
+  --color-scatto-black: var(--scatto-black);
+  --color-scatto-white: var(--scatto-white);
+  --color-scatto-gray-dark: var(--scatto-gray-dark);
+  --color-scatto-orange: var(--scatto-orange);
+  --color-scatto-orange-hover: var(--scatto-orange-hover);
+  --color-scatto-gray-medium: var(--scatto-gray-medium);
+  --color-scatto-gray-light: var(--scatto-gray-light);
   --font-sans: var(--font-inter);
 }
 
@@ -70,23 +70,34 @@ html {
 }
 
 body {
-  background: var(--nero-black);
-  color: var(--nero-white);
-  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--scatto-black);
+  color: var(--scatto-white);
+  font-family:
+    var(--font-inter),
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   line-height: 1.6;
   overflow-x: hidden;
 }
 
 ::selection {
-  background: var(--nero-orange);
-  color: var(--nero-white);
+  background: var(--scatto-orange);
+  color: var(--scatto-white);
 }
 
 /* ═══════════════════════════════════════════════════════════
    Typography
    ═══════════════════════════════════════════════════════════ */
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -101,16 +112,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--nero-black);
+  background: var(--scatto-black);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--nero-gray-dark);
+  background: var(--scatto-gray-dark);
   border-radius: var(--radius-full);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--nero-gray-medium);
+  background: var(--scatto-gray-medium);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -123,13 +134,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .animated-underline::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -2px;
   left: 0;
   width: 0;
   height: 1px;
-  background: var(--nero-orange);
+  background: var(--scatto-orange);
   transition: width var(--transition-base);
 }
 
@@ -153,15 +164,27 @@ h1, h2, h3, h4, h5, h6 {
    ═══════════════════════════════════════════════════════════ */
 
 .gradient-orange {
-  background: linear-gradient(135deg, var(--nero-orange) 0%, #FF8555 100%);
+  background: linear-gradient(135deg, var(--scatto-orange) 0%, #ff8555 100%);
 }
 
 .gradient-dark {
-  background: linear-gradient(180deg, var(--nero-gray-dark) 0%, var(--nero-black) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--scatto-gray-dark) 0%,
+    var(--scatto-black) 100%
+  );
 }
 
 .gradient-radial-orange {
-  background: radial-gradient(ellipse at center, rgba(255, 107, 53, 0.15) 0%, transparent 70%);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 107, 53, 0.15) 0%,
+    transparent 70%
+  );
+}
+
+.bg-gradient-radial {
+  background: radial-gradient(ellipse at center, var(--tw-gradient-stops));
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -174,8 +197,8 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
   gap: 0.5rem;
   padding: 1rem 2rem;
-  background: var(--nero-orange);
-  color: var(--nero-white);
+  background: var(--scatto-orange);
+  color: var(--scatto-white);
   font-weight: 600;
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
@@ -184,7 +207,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .btn-primary:hover {
-  background: var(--nero-orange-hover);
+  background: var(--scatto-orange-hover);
   transform: translateY(-2px);
   box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
 }
@@ -196,7 +219,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 0.5rem;
   padding: 1rem 2rem;
   background: transparent;
-  color: var(--nero-white);
+  color: var(--scatto-white);
   font-weight: 600;
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
@@ -205,7 +228,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .btn-secondary:hover {
-  border-color: var(--nero-white);
+  border-color: var(--scatto-white);
   background: rgba(255, 255, 255, 0.05);
 }
 
@@ -231,7 +254,7 @@ h1, h2, h3, h4, h5, h6 {
   top: 0;
   left: 0;
   height: 2px;
-  background: var(--nero-orange);
+  background: var(--scatto-orange);
   transform-origin: left;
   z-index: 9999;
 }
@@ -241,7 +264,11 @@ h1, h2, h3, h4, h5, h6 {
    ═══════════════════════════════════════════════════════════ */
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--nero-white) 0%, var(--nero-gray-light) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--scatto-white) 0%,
+    var(--scatto-gray-light) 100%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -263,7 +290,7 @@ h1, h2, h3, h4, h5, h6 {
    Responsive Container
    ═══════════════════════════════════════════════════════════ */
 
-.container-nero {
+.container-scatto {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
@@ -271,13 +298,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (min-width: 768px) {
-  .container-nero {
+  .container-scatto {
     padding: 0 2rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .container-nero {
+  .container-scatto {
     padding: 0 3rem;
   }
 }

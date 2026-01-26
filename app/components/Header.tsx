@@ -5,10 +5,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 
 const navItems = [
-  { label: "Projetos", href: "#cases" },
+  { label: "Cases", href: "#cases" },
   { label: "Soluções", href: "#solucoes" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Contato", href: "#contato" },
+  { label: "Processo", href: "#processo" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 export default function Header() {
@@ -36,14 +36,16 @@ export default function Header() {
             : "bg-transparent"
         }`}
       >
-        <div className="container-nero">
+        <div className="container-scatto">
           <nav className="flex items-center justify-between h-20">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-1 group">
+            <Link href="/" className="flex items-center gap-2 group">
               <span className="text-2xl font-extrabold tracking-tight text-[#FAFAFA]">
-                NERO
+                SCATTO
               </span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#FF6B35] group-hover:scale-125 transition-transform duration-200" />
+              <span className="text-sm font-medium text-[#6B6B6B] group-hover:text-blue-400 transition-colors duration-200">
+                studio
+              </span>
             </Link>
 
             {/* Desktop Navigation */}
@@ -62,26 +64,26 @@ export default function Header() {
 
             {/* CTA Button */}
             <div className="hidden md:block">
-              <Link
-                href="#contato"
-                className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#FF6B35] text-[#FAFAFA] text-sm font-semibold rounded-lg hover:bg-[#FF8555] transition-all duration-200 hover:shadow-[0_8px_24px_rgba(255,107,53,0.3)]"
-              >
-                Agendar conversa
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  className="transition-transform duration-200 group-hover:translate-x-1"
-                >
-                  <path
-                    d="M3.33337 8H12.6667M12.6667 8L8.00004 3.33334M12.6667 8L8.00004 12.6667"
-                    stroke="currentColor"
-                    strokeWidth="1.5"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
+              <Link href="#contato" className="group relative inline-block">
+                <span className="absolute inset-0 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg blur opacity-30 group-hover:opacity-50 transition-opacity duration-200" />
+                <span className="relative inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-blue-500 to-cyan-500 text-white text-sm font-semibold rounded-lg hover:shadow-[0_8px_24px_rgba(59,130,246,0.3)] transition-all duration-200">
+                  Agendar Consultoria
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    className="transition-transform duration-200 group-hover:translate-x-1"
+                  >
+                    <path
+                      d="M3.33337 8H12.6667M12.6667 8L8.00004 3.33334M12.6667 8L8.00004 12.6667"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </span>
               </Link>
             </div>
 
@@ -138,7 +140,7 @@ export default function Header() {
               exit={{ y: -100 }}
               className="absolute top-20 left-0 right-0 bg-[#0A0A0A] border-b border-white/10"
             >
-              <ul className="container-nero py-6 flex flex-col gap-4">
+              <ul className="container-scatto py-6 flex flex-col gap-4">
                 {navItems.map((item, index) => (
                   <motion.li
                     key={item.label}
@@ -149,7 +151,7 @@ export default function Header() {
                     <Link
                       href={item.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block py-2 text-lg font-medium text-[#FAFAFA] hover:text-[#FF6B35] transition-colors"
+                      className="block py-2 text-lg font-medium text-[#FAFAFA] hover:text-blue-400 transition-colors"
                     >
                       {item.label}
                     </Link>
@@ -164,9 +166,9 @@ export default function Header() {
                   <Link
                     href="#contato"
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="btn-primary w-full text-center"
+                    className="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold rounded-lg"
                   >
-                    Agendar conversa
+                    Agendar Consultoria
                   </Link>
                 </motion.li>
               </ul>

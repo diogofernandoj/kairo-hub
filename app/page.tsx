@@ -1,8 +1,7 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import Stats from "./components/Stats";
-import Solutions from "./components/Solutions";
 import Cases from "./components/Cases";
+import Solutions from "./components/Solutions";
 import Process from "./components/Process";
 import Differentials from "./components/Differentials";
 import FAQ from "./components/FAQ";
@@ -17,9 +16,8 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <Stats />
-        <Solutions />
         <Cases />
+        <Solutions />
         <Process />
         <Differentials />
         <FAQ />
