@@ -44,7 +44,7 @@ export default function Header() {
                 SCATTO
               </span>
               <span className="text-sm font-medium text-[#6B6B6B] group-hover:text-blue-400 transition-colors duration-200">
-                studio
+                tech
               </span>
             </Link>
 

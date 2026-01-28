@@ -64,7 +64,7 @@ export default function Footer() {
               <span className="text-2xl font-extrabold tracking-tight text-[#FAFAFA]">
                 SCATTO
               </span>
-              <span className="text-sm font-medium text-[#6B6B6B]">studio</span>
+              <span className="text-sm font-medium text-[#6B6B6B]">tech</span>
             </Link>
             <p className="text-[#6B6B6B] mb-8 text-sm leading-relaxed max-w-xs">
               Engenharia de software + Inteligência Artificial para transformar
