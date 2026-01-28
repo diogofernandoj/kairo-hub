@@ -10,9 +10,10 @@
   --scatto-white: #fafafa;
   --scatto-gray-dark: #1a1a1a;
 
-  /* Accent Colors */
-  --scatto-orange: #ff6b35;
-  --scatto-orange-hover: #ff8555;
+  /* Accent Colors - Blue/Cyan gradient */
+  --scatto-blue: #3b82f6;
+  --scatto-cyan: #22d3ee;
+  --scatto-blue-dark: #2563eb;
   --scatto-gray-medium: #6b6b6b;
   --scatto-gray-light: #8a8a8a;
 
@@ -48,8 +49,9 @@
   --color-scatto-black: var(--scatto-black);
   --color-scatto-white: var(--scatto-white);
   --color-scatto-gray-dark: var(--scatto-gray-dark);
-  --color-scatto-orange: var(--scatto-orange);
-  --color-scatto-orange-hover: var(--scatto-orange-hover);
+  --color-scatto-blue: var(--scatto-blue);
+  --color-scatto-cyan: var(--scatto-cyan);
+  --color-scatto-blue-dark: var(--scatto-blue-dark);
   --color-scatto-gray-medium: var(--scatto-gray-medium);
   --color-scatto-gray-light: var(--scatto-gray-light);
   --font-sans: var(--font-inter);
@@ -84,7 +86,7 @@ body {
 }
 
 ::selection {
-  background: var(--scatto-orange);
+  background: rgba(59, 130, 246, 0.3);
   color: var(--scatto-white);
 }
 
@@ -140,7 +142,7 @@ h6 {
   left: 0;
   width: 0;
   height: 1px;
-  background: var(--scatto-orange);
+  background: linear-gradient(90deg, var(--scatto-blue), var(--scatto-cyan));
   transition: width var(--transition-base);
 }
 
@@ -163,8 +165,8 @@ h6 {
    Gradient Backgrounds
    ═══════════════════════════════════════════════════════════ */
 
-.gradient-orange {
-  background: linear-gradient(135deg, var(--scatto-orange) 0%, #ff8555 100%);
+.gradient-blue {
+  background: linear-gradient(135deg, var(--scatto-blue) 0%, var(--scatto-cyan) 100%);
 }
 
 .gradient-dark {
@@ -175,10 +177,10 @@ h6 {
   );
 }
 
-.gradient-radial-orange {
+.gradient-radial-blue {
   background: radial-gradient(
     ellipse at center,
-    rgba(255, 107, 53, 0.15) 0%,
+    rgba(59, 130, 246, 0.15) 0%,
     transparent 70%
   );
 }
@@ -197,7 +199,7 @@ h6 {
   justify-content: center;
   gap: 0.5rem;
   padding: 1rem 2rem;
-  background: var(--scatto-orange);
+  background: linear-gradient(135deg, var(--scatto-blue) 0%, var(--scatto-cyan) 100%);
   color: var(--scatto-white);
   font-weight: 600;
   border-radius: var(--radius-lg);
@@ -207,9 +209,9 @@ h6 {
 }
 
 .btn-primary:hover {
-  background: var(--scatto-orange-hover);
+  background: linear-gradient(135deg, var(--scatto-blue-dark) 0%, var(--scatto-blue) 100%);
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
 }
 
 .btn-secondary {
@@ -254,7 +256,7 @@ h6 {
   top: 0;
   left: 0;
   height: 2px;
-  background: var(--scatto-orange);
+  background: linear-gradient(90deg, var(--scatto-blue), var(--scatto-cyan));
   transform-origin: left;
   z-index: 9999;
 }
@@ -278,12 +280,12 @@ h6 {
    Glow Effects
    ═══════════════════════════════════════════════════════════ */
 
-.glow-orange {
-  box-shadow: 0 0 40px rgba(255, 107, 53, 0.3);
+.glow-blue {
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.3);
 }
 
 .glow-subtle {
-  box-shadow: 0 0 80px rgba(255, 107, 53, 0.1);
+  box-shadow: 0 0 80px rgba(59, 130, 246, 0.1);
 }
 
 /* ═══════════════════════════════════════════════════════════

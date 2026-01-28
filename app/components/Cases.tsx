@@ -207,7 +207,7 @@ export default function Cases() {
                               </div>
                               <div className="p-2 rounded-lg bg-[#1A1A1A]">
                                 <div className="h-2 w-8 rounded bg-white/10 mb-1" />
-                                <div className="h-4 w-14 rounded bg-amber-500/30" />
+                                <div className="h-4 w-14 rounded bg-violet-500/30" />
                               </div>
                             </div>
                             {/* Chart area */}

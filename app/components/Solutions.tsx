@@ -77,8 +77,8 @@ const solutions = [
     subtitle: "Automação de Processos",
     description:
       "Conectamos suas ferramentas. Emissão de notas, relatórios de comissão e controle de estoque integrados. Menos erro humano, mais margem de lucro.",
-    gradient: "from-amber-500 to-orange-500",
-    glowColor: "amber",
+    gradient: "from-emerald-500 to-teal-500",
+    glowColor: "emerald",
     features: [
       "Integração com ERPs e CRMs",
       "Relatórios automáticos",
@@ -234,7 +234,7 @@ function StickyCard({
                         ? "border-blue-500"
                         : solution.glowColor === "violet"
                           ? "border-violet-500"
-                          : "border-amber-500"
+                          : "border-emerald-500"
                     }`}
                   />
                   {/* Middle ring */}
@@ -244,7 +244,7 @@ function StickyCard({
                         ? "border-cyan-500"
                         : solution.glowColor === "violet"
                           ? "border-purple-500"
-                          : "border-orange-500"
+                          : "border-teal-500"
                     }`}
                   />
                   {/* Inner circle */}
