@@ -1,21 +1,22 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════════════
-   SCATTO - Design System
+   KAIRO HUB - Design System
    ═══════════════════════════════════════════════════════════ */
 
 :root {
   /* Primary Colors */
-  --scatto-black: #0a0a0a;
-  --scatto-white: #fafafa;
-  --scatto-gray-dark: #1a1a1a;
+  --kairo-black: #080808;
+  --kairo-white: #fafafa;
+  --kairo-gray-dark: #141414;
 
-  /* Accent Colors - Blue/Cyan gradient */
-  --scatto-blue: #3b82f6;
-  --scatto-cyan: #22d3ee;
-  --scatto-blue-dark: #2563eb;
-  --scatto-gray-medium: #6b6b6b;
-  --scatto-gray-light: #8a8a8a;
+  /* Accent Colors - Blue */
+  --kairo-blue: #3b82f6;
+  --kairo-blue-light: #60a5fa;
+  --kairo-blue-dark: #2563eb;
+  --kairo-indigo: #6366f1;
+  --kairo-gray-medium: #6b6b6b;
+  --kairo-gray-light: #8a8a8a;
 
   /* Spacing (8px system) */
   --space-1: 0.5rem;
@@ -46,14 +47,15 @@
 }
 
 @theme inline {
-  --color-scatto-black: var(--scatto-black);
-  --color-scatto-white: var(--scatto-white);
-  --color-scatto-gray-dark: var(--scatto-gray-dark);
-  --color-scatto-blue: var(--scatto-blue);
-  --color-scatto-cyan: var(--scatto-cyan);
-  --color-scatto-blue-dark: var(--scatto-blue-dark);
-  --color-scatto-gray-medium: var(--scatto-gray-medium);
-  --color-scatto-gray-light: var(--scatto-gray-light);
+  --color-kairo-black: var(--kairo-black);
+  --color-kairo-white: var(--kairo-white);
+  --color-kairo-gray-dark: var(--kairo-gray-dark);
+  --color-kairo-blue: var(--kairo-blue);
+  --color-kairo-blue-light: var(--kairo-blue-light);
+  --color-kairo-blue-dark: var(--kairo-blue-dark);
+  --color-kairo-indigo: var(--kairo-indigo);
+  --color-kairo-gray-medium: var(--kairo-gray-medium);
+  --color-kairo-gray-light: var(--kairo-gray-light);
   --font-sans: var(--font-inter);
 }
 
@@ -72,8 +74,8 @@ html {
 }
 
 body {
-  background: var(--scatto-black);
-  color: var(--scatto-white);
+  background: var(--kairo-black);
+  color: var(--kairo-white);
   font-family:
     var(--font-inter),
     -apple-system,
@@ -87,7 +89,7 @@ body {
 
 ::selection {
   background: rgba(59, 130, 246, 0.3);
-  color: var(--scatto-white);
+  color: var(--kairo-white);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -114,16 +116,16 @@ h6 {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--scatto-black);
+  background: var(--kairo-black);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--scatto-gray-dark);
+  background: var(--kairo-gray-dark);
   border-radius: var(--radius-full);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--scatto-gray-medium);
+  background: var(--kairo-gray-medium);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -142,7 +144,11 @@ h6 {
   left: 0;
   width: 0;
   height: 1px;
-  background: linear-gradient(90deg, var(--scatto-blue), var(--scatto-cyan));
+  background: linear-gradient(
+    90deg,
+    var(--kairo-blue),
+    var(--kairo-blue-light)
+  );
   transition: width var(--transition-base);
 }
 
@@ -156,9 +162,9 @@ h6 {
 
 .grid-pattern {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -166,22 +172,18 @@ h6 {
    ═══════════════════════════════════════════════════════════ */
 
 .gradient-blue {
-  background: linear-gradient(135deg, var(--scatto-blue) 0%, var(--scatto-cyan) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--kairo-blue) 0%,
+    var(--kairo-blue-light) 100%
+  );
 }
 
 .gradient-dark {
   background: linear-gradient(
     180deg,
-    var(--scatto-gray-dark) 0%,
-    var(--scatto-black) 100%
-  );
-}
-
-.gradient-radial-blue {
-  background: radial-gradient(
-    ellipse at center,
-    rgba(59, 130, 246, 0.15) 0%,
-    transparent 70%
+    var(--kairo-gray-dark) 0%,
+    var(--kairo-black) 100%
   );
 }
 
@@ -199,8 +201,12 @@ h6 {
   justify-content: center;
   gap: 0.5rem;
   padding: 1rem 2rem;
-  background: linear-gradient(135deg, var(--scatto-blue) 0%, var(--scatto-cyan) 100%);
-  color: var(--scatto-white);
+  background: linear-gradient(
+    135deg,
+    var(--kairo-blue) 0%,
+    var(--kairo-blue-light) 100%
+  );
+  color: white;
   font-weight: 600;
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
@@ -209,9 +215,13 @@ h6 {
 }
 
 .btn-primary:hover {
-  background: linear-gradient(135deg, var(--scatto-blue-dark) 0%, var(--scatto-blue) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--kairo-blue-dark) 0%,
+    var(--kairo-blue) 100%
+  );
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.35);
 }
 
 .btn-secondary {
@@ -221,17 +231,17 @@ h6 {
   gap: 0.5rem;
   padding: 1rem 2rem;
   background: transparent;
-  color: var(--scatto-white);
+  color: var(--kairo-white);
   font-weight: 600;
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   cursor: pointer;
 }
 
 .btn-secondary:hover {
-  border-color: var(--scatto-white);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(59, 130, 246, 0.4);
+  background: rgba(59, 130, 246, 0.05);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -244,7 +254,7 @@ h6 {
 
 .card-hover:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -256,7 +266,11 @@ h6 {
   top: 0;
   left: 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--scatto-blue), var(--scatto-cyan));
+  background: linear-gradient(
+    90deg,
+    var(--kairo-blue),
+    var(--kairo-blue-light)
+  );
   transform-origin: left;
   z-index: 9999;
 }
@@ -268,8 +282,8 @@ h6 {
 .text-gradient {
   background: linear-gradient(
     135deg,
-    var(--scatto-white) 0%,
-    var(--scatto-gray-light) 100%
+    var(--kairo-white) 0%,
+    var(--kairo-gray-light) 100%
   );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -285,28 +299,28 @@ h6 {
 }
 
 .glow-subtle {
-  box-shadow: 0 0 80px rgba(59, 130, 246, 0.1);
+  box-shadow: 0 0 80px rgba(59, 130, 246, 0.08);
 }
 
 /* ═══════════════════════════════════════════════════════════
    Responsive Container
    ═══════════════════════════════════════════════════════════ */
 
-.container-scatto {
+.container-kairo {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
 @media (min-width: 768px) {
-  .container-scatto {
+  .container-kairo {
     padding: 0 2rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .container-scatto {
+  .container-kairo {
     padding: 0 3rem;
   }
 }

@@ -85,7 +85,7 @@ export default function Stats() {
 
   return (
     <section ref={containerRef} className="py-20 md:py-32">
-      <div className="container-scatto">
+      <div className="container-kairo">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}

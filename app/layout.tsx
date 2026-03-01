@@ -9,31 +9,34 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "SCATTO | Tecnologia que trabalha por você",
+  title: "Kairo Hub | Software Sob Demanda e Automações para Empresas",
   description:
-    "Sites, sistemas e automações para quem não tem tempo a perder. Enquanto você cuida do seu negócio, a gente cuida da tecnologia.",
+    "Desenvolvemos software sob demanda e automações de alta performance para empresas que faturam alto. Elimine gargalos operacionais, reduza custos e multiplique a capacidade do seu time.",
   keywords: [
-    "site para autônomo",
-    "sistema de agendamento",
-    "automação whatsapp",
-    "site para barbearia",
-    "sistema para clínica",
-    "landing page",
-    "site para negócio local",
+    "software sob demanda",
+    "automação empresarial",
+    "desenvolvimento de sistemas",
+    "inteligência artificial para empresas",
+    "automação de processos",
+    "software personalizado",
+    "agência de software B2B",
+    "integração de sistemas",
+    "RPA automação",
+    "software para empresas",
   ],
-  authors: [{ name: "SCATTO" }],
+  authors: [{ name: "Kairo Hub" }],
   openGraph: {
-    title: "SCATTO | Tecnologia que trabalha por você",
+    title: "Kairo Hub | Software Sob Demanda e Automações para Empresas",
     description:
-      "Sites, sistemas e automações para quem não tem tempo a perder. A tecnologia certa pro seu negócio crescer.",
+      "Software sob demanda e automações que eliminam gargalos, multiplicam a capacidade do seu time e protegem sua margem. Para empresas que não aceitam mediocridade.",
     type: "website",
     locale: "pt_BR",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SCATTO | Tecnologia que trabalha por você",
+    title: "Kairo Hub | Software Sob Demanda e Automações para Empresas",
     description:
-      "Sites, sistemas e automações para quem não tem tempo a perder. A tecnologia certa pro seu negócio crescer.",
+      "Software sob demanda e automações que eliminam gargalos, multiplicam a capacidade do seu time e protegem sua margem.",
   },
   robots: {
     index: true,
